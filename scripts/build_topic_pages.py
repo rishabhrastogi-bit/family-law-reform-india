@@ -30,7 +30,8 @@ INDEX = os.path.join(ROOT, "index.html")
 SITEMAP = os.path.join(ROOT, "sitemap.xml")
 
 # Pages that are not generated here but belong in the sitemap.
-STATIC_PAGES = [("", "index.html"), ("court-vc-links.html", "court-vc-links.html")]
+# Public addresses have no ".html": Netlify serves /x from x.html and rewrites links to that form.
+STATIC_PAGES = [("", "index.html"), ("court-vc-links", "court-vc-links.html")]
 
 TOPICS = [
     {
@@ -382,7 +383,7 @@ def plain(s):
 
 
 def render(topic, cards, topics_meta, updated):
-    url = SITE + topic["slug"] + ".html"
+    url = SITE + topic["slug"]
     used = set()
     n = len(cards)
     groups = {"sc": 0, "hc": 0, "other": 0}
@@ -402,8 +403,8 @@ def render(topic, cards, topics_meta, updated):
     topic_links = []
     for t in topics_meta:
         cur = ' aria-current="page"' if t["slug"] == topic["slug"] else ""
-        topic_links.append('<a href="%s.html"%s>%s (%d)</a>' % (t["slug"], cur, html.escape(t["nav"]), t["count"]))
-    footer_topics = "".join('<li><a href="%s.html">%s</a></li>' % (t["slug"], html.escape(t["nav"]))
+        topic_links.append('<a href="%s"%s>%s (%d)</a>' % (t["slug"], cur, html.escape(t["nav"]), t["count"]))
+    footer_topics = "".join('<li><a href="%s">%s</a></li>' % (t["slug"], html.escape(t["nav"]))
                             for t in topics_meta)
 
     ld = {
@@ -480,7 +481,7 @@ def render(topic, cards, topics_meta, updated):
   </a>
   <nav class="tp-header-links" aria-label="Site">
     <a href="./#evidence-room">Evidence Room</a>
-    <a href="court-vc-links.html">Court VC Links</a>
+    <a href="court-vc-links">Court VC Links</a>
     <a href="./#join" class="tp-join">Join Network</a>
   </nav>
 </header>
@@ -551,7 +552,7 @@ def render(topic, cards, topics_meta, updated):
     </nav>
     <nav aria-label="More from FLRN">
       <div class="footer-nav-title">More from FLRN</div>
-      <ul><li><a href="./">Home</a></li><li><a href="./#evidence-room">All judgments</a></li><li><a href="./#petitions">Petitions</a></li><li><a href="./#coalition">Coalition</a></li><li><a href="court-vc-links.html">Court VC Links</a></li><li><a href="./#join">Join Network</a></li></ul>
+      <ul><li><a href="./">Home</a></li><li><a href="./#evidence-room">All judgments</a></li><li><a href="./#petitions">Petitions</a></li><li><a href="./#coalition">Coalition</a></li><li><a href="court-vc-links">Court VC Links</a></li><li><a href="./#join">Join Network</a></li></ul>
     </nav>
   </div>
   <div class="footer-bottom">&copy; 2026 Family Law Reform Network India (FLRN).</div>
@@ -590,7 +591,7 @@ def update_index(src, cards, topics_meta):
     end = "<!-- topic-links:end -->"
     if start not in src or end not in src:
         sys.exit("index.html is missing the topic-links markers")
-    links = "".join('<a href="%s.html">%s (%d)</a>' % (t["slug"], html.escape(t["nav"]), t["count"])
+    links = "".join('<a href="%s">%s (%d)</a>' % (t["slug"], html.escape(t["nav"]), t["count"])
                     for t in topics_meta)
     block = ('%s\n    <nav class="er-topic-links reveal" aria-label="Judgments by topic">'
              '<span class="er-topic-label">Open a topic page:</span>%s</nav>\n    %s' % (start, links, end))
@@ -655,7 +656,7 @@ def main():
             with open(path, "w", encoding="utf-8") as f:
                 f.write(render(t, picked, topics_meta, date))
             changed.append(t["slug"] + ".html")
-        sitemap.append((SITE + t["slug"] + ".html", date))
+        sitemap.append((SITE + t["slug"], date))
         print("%-32s %3d cards  updated %s" % (t["slug"] + ".html", len(picked), date))
 
     new_src, counts = update_index(src, cards, topics_meta)
