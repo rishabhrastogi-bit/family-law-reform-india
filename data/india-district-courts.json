@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-24",
+ "checked": "2026-12-01",
  "source": "Official district court websites (*.dcourts.gov.in), discovered via certificate-transparency logs and each site's own Documents page and search",
  "courts": [
   {
@@ -1547,8 +1547,8 @@
    "state": "Haryana",
    "site": "https://palwal.dcourts.gov.in/",
    "vc_page": null,
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec02504c296f8eb5fd521e744da4e837/uploads/2026/11/2026111757.pdf",
-   "vc_file_date": "2026-11-17",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec02504c296f8eb5fd521e744da4e837/uploads/2026/12/2026120161.pdf",
+   "vc_file_date": "2026-12-01",
    "vc_file_title": "Links for Video Conferencing in Courts",
    "search": "https://palwal.dcourts.gov.in/?s=video+conferencing"
   },
@@ -1557,8 +1557,8 @@
    "state": "Haryana",
    "site": "https://panchkula.dcourts.gov.in/",
    "vc_page": null,
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec0238811c5285e34e2e3319ab7d9f2c/uploads/2026/09/2026090155.pdf",
-   "vc_file_date": "2026-09-01",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec0238811c5285e34e2e3319ab7d9f2c/uploads/2026/11/2026112662.pdf",
+   "vc_file_date": "2026-11-26",
    "vc_file_title": "Links for Video Conferencing in Courts",
    "search": "https://panchkula.dcourts.gov.in/?s=video+conferencing"
   },
@@ -3757,8 +3757,8 @@
    "state": "Punjab",
    "site": "https://patiala.dcourts.gov.in/",
    "vc_page": null,
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec032131f8ecf18db66a758f718dc729/uploads/2026/10/2026102198.pdf",
-   "vc_file_date": "2026-10-21",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec032131f8ecf18db66a758f718dc729/uploads/2026/11/2026112787.pdf",
+   "vc_file_date": "2026-11-27",
    "vc_file_title": "Links for Video Conferencing in Courts",
    "search": "https://patiala.dcourts.gov.in/?s=video+conferencing"
   },
@@ -4057,9 +4057,9 @@
    "state": "Rajasthan",
    "site": "https://jodhpurmetro.dcourts.gov.in/",
    "vc_page": null,
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec02032dd17b77fab7d51a476c5ff2b5/uploads/2026/09/2026091462.pdf",
-   "vc_file_date": "2026-09-14",
-   "vc_file_title": "Video Conferencing Links of All Courts",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec02032dd17b77fab7d51a476c5ff2b5/uploads/2026/11/2026112836.pdf",
+   "vc_file_date": "2026-11-28",
+   "vc_file_title": "NIC VC Meeting Links of All Courts",
    "search": "https://jodhpurmetro.dcourts.gov.in/?s=video+conferencing"
   },
   {
