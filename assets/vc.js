@@ -10,7 +10,7 @@ const norm = s => String(s).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim(
 const safe = u => /^https?:\/\//i.test(u || '') ? u : '';
 const a = (u, text, cls) => '<a' + (cls ? ' class="' + cls + '"' : '') + ' href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(text) + '</a>';
 const day = iso => { const d = new Date(iso + 'T00:00'); return isNaN(d) ? iso : d.toLocaleDateString('en-IN', {day: 'numeric', month: 'long', year: 'numeric'}); };
-const PAGE = 30;
+const PAGE = 60;
 let courts = [], judges = [], oldBefore = '', limit = PAGE;
 
 function csv(text) {
@@ -87,9 +87,9 @@ const courtRow = c => {
     + (c.judges ? '<p><button class="linkbtn" type="button" data-court="' + esc(c.id) + '"><u>See ' + c.judges.length + ' judges, each with a link</u></button></p>' : !c.vc_file && !c.vc_page ? '<p class="mute">We have not found a video list on this court’s site yet.</p>' : '')
     + '</div><div class="court-links">' + links.filter(Boolean).join('') + '</div></article>';
 };
-const judgeRow = j => '<article class="court"><div><h3>' + esc(j.name) + '</h3><p class="mute">' + esc(j.role) + '</p></div><div><p>' + esc(j.court) + '</p>'
-  + (j.email ? '<p class="mute"><a href="mailto:' + esc(j.email) + '">' + esc(j.email) + '</a></p>' : '') + '</div><div class="court-links">'
-  + (j.url ? a(j.url, 'Join the video court', 'btn btn-gold') : '<span class="old">No working link in the court’s list</span>') + (j.source ? a(j.source, 'Official list') : '') + '</div></article>';
+const judgeRow = (j, open) => '<details class="judge"' + (open ? ' open' : '') + '><summary><b>' + esc(j.name) + '</b><span>' + esc(j.role) + '</span></summary><div>'
+  + '<p class="mute">' + esc(j.role) + ', ' + esc(j.court) + (j.email ? ' · <a href="mailto:' + esc(j.email) + '">' + esc(j.email) + '</a>' : '') + '</p><p class="court-links">'
+  + (j.url ? a(j.url, 'Join the video court', 'btn btn-gold') : '<span class="old">No working link in the court’s list</span>') + (j.source ? a(j.source, 'Official list') : '') + '</p></div></details>';
 
 function draw() {
   const words = norm(q.value).split(' ').filter(Boolean), c = courts.find(x => x.id === courtSel.value);
@@ -108,7 +108,7 @@ function draw() {
   }
   const rows = js.map(j => [0, j]).concat(cs.map(x => [1, x]));
   if (words.length) rows.sort((x, y) => y[0] - x[0]);
-  out.innerHTML = rows.slice(0, limit).map(([k, x]) => k ? courtRow(x) : judgeRow(x)).join('');
+  out.innerHTML = rows.slice(0, limit).map(([k, x]) => k ? courtRow(x) : judgeRow(x, js.length === 1)).join('');
   more.hidden = rows.length <= limit;
   const any = words.length || stateSel.value;
   status.innerHTML = !any ? esc(status.dataset.ready) : rows.length ? rows.length + (rows.length === 1 ? ' result' : ' results')

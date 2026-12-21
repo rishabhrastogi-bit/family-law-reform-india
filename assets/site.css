@@ -336,7 +336,16 @@ details.fold { border-top: 2px solid var(--ink); } details.fold:last-of-type { b
 .vc-search { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .75rem; align-items: end; margin-top: 1rem; }
 .court { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.5fr) auto; gap: .5rem 2rem; padding: 1.2rem 0; border-top: 1px solid var(--line); align-items: start; content-visibility: auto; contain-intrinsic-size: auto 110px; }
 .court h3 { font-size: 1.4rem; } .court-links { display: flex; flex-wrap: wrap; gap: .4rem 1.35rem; align-items: center; } .court-links > * { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; }
-.court .btn { min-height: 46px; font-size: 1.08rem; } .old { color: var(--red); font-weight: 600; }
+.court .btn { min-height: 46px; font-size: 1.08rem; }
+.judge { border-top: 1px solid var(--line); } .judge:last-child { border-bottom: 1px solid var(--line); }
+.judge summary { display: flex; align-items: center; gap: .75rem; min-height: 52px; padding: .35rem 0; cursor: pointer; list-style: none; line-height: 1.2; }
+.judge summary::-webkit-details-marker { display: none; }
+.judge summary b { flex: 0 1 auto; max-width: 60%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-stretch: 88%; font-size: 1.12rem; }
+.judge summary span { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--mute); font-size: 1rem; }
+.judge summary::after { content: ""; flex: none; width: .55rem; height: .55rem; margin: 0 .35rem .2rem 0; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .2s; }
+.judge[open] summary::after { transform: translate(0, .2rem) rotate(-135deg); }
+.judge summary:hover b { text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.judge > div { padding: 0 0 1rem; display: grid; gap: .4rem; } .judge > div p { overflow-wrap: anywhere; } .judge .court-links .btn { min-height: 46px; } .old { color: var(--red); font-weight: 600; }
 .court-panel { background: var(--dusk); border-radius: 10px; padding: 1.5rem 1.75rem; margin-bottom: 1.5rem; } .court-panel a { text-decoration-color: var(--ink); } .court-panel .btn { text-decoration: none; }
 
 .jstatus { margin: 1.75rem 0 1.25rem; font-weight: 600; max-width: 46em; }
