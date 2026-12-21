@@ -221,7 +221,7 @@ HELP_MENU = [("police-at-your-door", "Police at your door", "Five questions to a
              ("legal-roadmap", "Legal roadmap", "Every step, for a husband and for a wife"),
              ("evidence-in-court", "Evidence in court", "Get your chats and recordings accepted"),
              ("draft-with-ai", "Draft with AI", "A first draft, without fake cases"),
-             ("court-tools", "Court tools", "E-filing, judges and case status"),
+             ("court-tools", "Court tools", "E-filing, judges, case status, apps"),
              ("legal-roadmap#free-legal-help", "Free legal help", "In every district of India")]
 MOVE_MENU = [("timeline", "Timeline", "1890 to today, year by year"),
              ("petitions", "Petitions", "Sign the open ones"),
