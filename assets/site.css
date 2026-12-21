@@ -159,6 +159,14 @@ html:not(.js) .needs { display: block; } html:not(.js) .need-panel { position: s
 .find form, .bigsearch { display: flex; gap: .6rem; max-width: 44rem; margin-top: 1.75rem; }
 .find input, .bigsearch input { flex: 1; height: 60px; padding: 0 1.1rem; border: 0; border-radius: 6px; background: #fff; color: var(--ink); font-size: 1.2rem; }
 .find .btn, .bigsearch .btn { min-height: 60px; }
+.quick-band { padding-block: 2.5rem; } .quick-band h2 { font-size: clamp(1.6rem, 1.4rem + .8vw, 2.1rem); }
+.quick { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; margin-top: 1.25rem; }
+.quick a { display: flex; align-items: center; gap: .8rem; min-height: 72px; height: 100%; padding: .7rem 1rem; background: var(--wash); border: 1px solid var(--line); border-radius: 8px; text-decoration: none; line-height: 1.15; }
+.quick a:hover, .quick a:focus-visible { border-color: var(--ink); background: #fff; }
+.quick .ic { flex: none; width: 1.7rem; height: 1.7rem; color: var(--ink); }
+.quick span { display: grid; gap: .2rem; min-width: 0; } .quick b { font-size: 1.08rem; } .quick small { color: var(--mute); font-size: .92rem; }
+.quick li:first-child a { background: var(--ink); color: #fff; border-color: var(--ink); } .quick li:first-child .ic { color: var(--gold); } .quick li:first-child small { color: var(--dusk-hi); }
+@media (max-width: 760px) { .quick { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; } .quick a { padding: .6rem .7rem; gap: .55rem; min-height: 64px; } .quick .ic { width: 1.4rem; height: 1.4rem; } .quick b { font-size: 1rem; } .quick small { font-size: .85rem; } }
 .topics { margin-top: 2.25rem; max-width: 44rem; }
 .topics li a { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: .62rem 0; border-top: 1px solid rgb(255 255 255 / .35); font-weight: 700; font-stretch: 80%; font-size: clamp(1.35rem, 1.2rem + .7vw, 1.8rem); line-height: 1.15; text-decoration: none; }
 .topics li a:hover { color: var(--dusk); } .topics li span { font-variant-numeric: tabular-nums; color: var(--dusk); }

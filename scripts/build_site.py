@@ -725,7 +725,17 @@ def home_page():
     move = '<section class="band"><div class="in"><h2>You are not the first. That is the point.</h2><div class="figs" style="margin:2.75rem 0 3.5rem">%s</div><div class="doors">%s</div></div></section>' % (figs, doors)
     join = ('<section class="band dusk"><div class="in head-row" style="margin-block:0"><div><h2>Add your step</h2><p class="lede">Run a page, filed a petition, won a ruling? '
             'Put it where the next person can stand on it.</p></div><a class="btn btn-ink" href="join">Join the network</a></div></section>')
-    return hero + help_band + find + latest + versus + move + join
+    quick_items = [("court-vc-links", "Court video links", "Join your hearing", "video"),
+                   ("https://services.ecourts.gov.in/", "Case status", "Official eCourts", "out"),
+                   ("tel:15100", "Free legal help", "Call NALSA 15100", "phone"),
+                   ("police-at-your-door", "Police at your door", "Your rights, now", "help"),
+                   ("judgments", "Judgments", "Search %d rulings" % len(RULINGS), "scale"),
+                   ("legal-roadmap", "Legal roadmap", "Every step", "file"),
+                   ("court-tools#e-filing", "File online", "eCourts e-filing", "file"),
+                   ("court-tools#help-services", "Apps and services", "Mediation, lawyers", "right")]
+    quick = ('<section class="band quick-band" aria-labelledby="quick-h"><div class="in"><h2 id="quick-h">Quick links</h2><ul class="quick">%s</ul></div></section>'
+             % "".join('<li><a href="%s">%s<span><b>%s</b><small>%s</small></span></a></li>' % (h, icon(ic), esc(t), esc(sub)) for h, t, sub, ic in quick_items))
+    return hero + quick + help_band + find + latest + versus + move + join
 
 
 OLD_HASHES = {"about": "about", "issues": "about#issues", "coalition": "coalition", "updates": "updates", "petitions": "petitions",
