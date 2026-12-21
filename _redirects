@@ -1,0 +1,6 @@
+# Working files. They are in the repo but are not part of the website.
+/content/*   /404.html  404!
+/scripts/*   /404.html  404!
+/.claude/*   /404.html  404!
+/.github/*   /404.html  404!
+/CLAUDE.md   /404.html  404!

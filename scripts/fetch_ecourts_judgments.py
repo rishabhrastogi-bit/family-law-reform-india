@@ -7,14 +7,14 @@ Runs a handful of topic-scoped searches against the free eCourtsIndia
 /api/partner/search endpoint (child custody, 498A/DV Act, maintenance,
 child rights), skips anything already on the site, and writes a markdown
 report of candidates for a human to review. It never calls a paid endpoint
-and never edits index.html.
+and never edits the site's own files.
 
 REMOVABILITY
 This script and its companion workflow (.github/workflows/fetch-judgments.yml)
 are fully optional and isolated from the live site:
   - They only ever produce ecourts-candidates.md on a throwaway branch/PR.
-  - index.html is read-only here (only to build the dedupe list) and is
-    never written to.
+  - content/judgments.json is read-only here (only to build the dedupe
+    list) and is never written to.
   - To stop using this automation permanently: delete this file, delete the
     workflow file, and remove the ECOURTS_API_TOKEN secret from
     Settings -> Secrets and variables -> Actions. Nothing else changes.
@@ -28,12 +28,12 @@ are fully optional and isolated from the live site:
 MANUAL VERIFICATION STILL REQUIRED
 This produces leads, not citations. Every entry in the report still needs
 the same independent verification (IndianKanoon / official source) applied
-to every other judgment on this site before it goes into index.html.
+to every other judgment on this site before it goes into
+content/judgments.json.
 """
 
 import json
 import os
-import re
 import ssl
 import sys
 import urllib.error
@@ -55,7 +55,7 @@ if not TOKEN:
     sys.exit("ECOURTS_API_TOKEN environment variable is required")
 
 LOOKBACK_DAYS = int(os.environ.get("LOOKBACK_DAYS", "45"))
-INDEX_HTML_PATH = os.environ.get("INDEX_HTML_PATH", "index.html")
+JUDGMENTS_PATH = os.environ.get("JUDGMENTS_PATH", "content/judgments.json")
 REPORT_PATH = os.environ.get("REPORT_PATH", "ecourts-candidates.md")
 
 # Supreme Court only for now. Extend with High Court codes (via
@@ -140,19 +140,10 @@ def api_get(path, params, retries=2):
             print(f"  connection error on attempt {attempt + 1} ({e}), retrying: {url}", file=sys.stderr)
 
 
-def existing_case_names(html_path):
+def existing_case_names(path):
     """Every case name already on the site, so we never suggest a duplicate."""
-    if not os.path.exists(html_path):
-        return []
-    with open(html_path, encoding="utf-8") as f:
-        html = f.read()
-    names = re.findall(r'<div class="er-case-name">(.*?)</div>', html, re.S)
-    cleaned = []
-    for n in names:
-        n = re.sub(r"<[^>]+>", "", n)
-        n = re.sub(r"&[a-z]+;", " ", n)
-        cleaned.append(n.lower().strip())
-    return cleaned
+    with open(path, encoding="utf-8") as f:
+        return [r["name"].lower().strip() for r in json.load(f)]
 
 
 def looks_like_duplicate(petitioner, respondent, known_names):
@@ -204,7 +195,7 @@ def preflight_check():
 
 def main():
     preflight_check()
-    known_names = existing_case_names(INDEX_HTML_PATH)
+    known_names = existing_case_names(JUDGMENTS_PATH)
 
     sections = []
     total_candidates = 0
@@ -247,7 +238,7 @@ def main():
         "after skipping anything already on the site.",
         "",
         "This is a research aid, not a publish pipeline — nothing here has been added to "
-        "index.html. Verify each citation independently (IndianKanoon / official source) "
+        "the site. Verify each citation independently (IndianKanoon / official source) "
         "before adding a card, same standard as every other judgment on this site.",
         "",
     ]

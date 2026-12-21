@@ -2,435 +2,62 @@
 <html lang="en-IN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Court VC Links India — District Court Video Conferencing | FLRN</title>
-<meta name="description" content="Find the official video-conferencing (VC) link for any district court in India — choose state, district or court, and (where available) the judge.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Court VC Links: All-India District Court &amp; Delhi Judges</title>
+<meta name="description" content="Find the official video conferencing link for district courts across India, and for Delhi judges by name. Checked every week.">
 <meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#17130f">
 <link rel="canonical" href="https://familylawreformindia.netlify.app/court-vc-links">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://familylawreformindia.netlify.app/court-vc-links">
 <meta property="og:site_name" content="Family Law Reform Network India">
 <meta property="og:locale" content="en_IN">
-<meta property="og:title" content="Court VC Links India — District Court Video Conferencing">
-<meta property="og:description" content="Find the official video-conferencing (VC) link for any district court in India — choose state, district or court, and (where available) the judge.">
-<meta property="og:image" content="https://familylawreformindia.netlify.app/og-image.jpg">
+<meta property="og:title" content="Court VC Links: All-India District Court &amp; Delhi Judges">
+<meta property="og:description" content="Find the official video conferencing link for district courts across India, and for Delhi judges by name. Checked every week.">
+<meta property="og:image" content="https://familylawreformindia.netlify.app/og-image.jpg?v=92c21110">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Family Law Reform Network India: petitions, advocates and court VC links">
+<meta property="og:image:alt" content="Family Law Reform Network India: every step forward builds on the last">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Court VC Links India — District Court Video Conferencing">
-<meta name="twitter:description" content="Find the official video-conferencing (VC) link for any district court in India — choose state, district or court, and (where available) the judge.">
-<meta name="twitter:image" content="https://familylawreformindia.netlify.app/og-image.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --dark: #050810;
-    --dark-2: #0a0f1a;
-    --dark-3: #111827;
-    --gold: #F59E0B;
-    --gold-light: #FCD34D;
-    --white: #FFFFFF;
-    --muted: #64748b;
-    --border: rgba(255,255,255,0.09);
-    --green: #25D366;
-  }
-  * , *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body { font-family: 'Inter', sans-serif; background: var(--dark); color: var(--white); min-height: 100vh; }
-
-  .wrap { max-width: 1100px; margin: 0 auto; padding: 48px 24px 96px; }
-
-  .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; margin-bottom: 28px; transition: color 0.2s; }
-  .back-link:hover { color: var(--gold-light); }
-
-  .section-label { font-size: 12px; color: var(--gold); letter-spacing: 3px; text-transform: uppercase; display: block; margin-bottom: 14px; }
-  h1 { font-size: clamp(28px, 4vw, 40px); font-weight: 800; line-height: 1.15; margin-bottom: 16px; }
-  .lead { color: rgba(255,255,255,0.72); font-size: 16px; line-height: 1.65; max-width: 760px; margin-bottom: 8px; }
-
-  .disclaimer {
-    margin-top: 28px; padding: 18px 20px; border-radius: 12px;
-    background: rgba(245,158,11,0.07); border: 1px solid rgba(245,158,11,0.25);
-    display: flex; gap: 12px; align-items: flex-start;
-  }
-  .disclaimer .icon { font-size: 18px; line-height: 1.4; flex-shrink: 0; }
-  .disclaimer p { font-size: 13.5px; line-height: 1.65; color: rgba(255,255,255,0.78); }
-  .disclaimer strong { color: var(--gold-light); }
-
-  .steps { margin-top: 36px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-  .step label { display: block; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; font-weight: 600; }
-  .step select, .judge-search input {
-    width: 100%; background: var(--dark-3); border: 1px solid var(--border); color: var(--white);
-    border-radius: 10px; padding: 12px 14px; font-size: 15px; font-family: inherit;
-  }
-  .step select { cursor: pointer; }
-  .step select:disabled { opacity: 0.45; cursor: not-allowed; }
-  .step select:focus, .judge-search input:focus { outline: none; border-color: var(--gold); }
-  .step .hint { display: block; margin-top: 6px; font-size: 12px; color: var(--muted); min-height: 16px; }
-
-  .judge-search { margin-top: 14px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
-  .judge-search input { flex: 1 1 320px; }
-  .judge-search input::placeholder { color: var(--muted); }
-  .reset-btn { background: transparent; border: 1px solid var(--border); color: rgba(255,255,255,0.7); border-radius: 10px; padding: 12px 16px; font-size: 14px; font-family: inherit; cursor: pointer; }
-  .reset-btn:hover { border-color: var(--gold); color: var(--gold-light); }
-
-  .meta-row { margin-top: 18px; font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
-
-  .court-panel { margin-top: 18px; padding: 20px 22px; border-radius: 14px; background: var(--dark-2); border: 1px solid var(--border); }
-  .court-panel h2 { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
-  .court-panel .state { color: rgba(255,255,255,0.6); font-size: 13px; margin-bottom: 14px; }
-  .court-panel .actions { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
-
-  .table-wrap { margin-top: 18px; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; overflow-x: auto; background: var(--dark-2); }
-  table { width: 100%; border-collapse: collapse; min-width: 680px; }
-  thead th {
-    text-align: left; font-size: 11px; letter-spacing: 1px; text-transform: uppercase;
-    color: var(--gold); padding: 14px 16px; background: rgba(255,255,255,0.03);
-    border-bottom: 1px solid var(--border); white-space: nowrap;
-  }
-  tbody td { padding: 13px 16px; font-size: 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
-  tbody tr:last-child td { border-bottom: none; }
-  tbody tr:hover { background: rgba(255,255,255,0.02); }
-  .name { font-weight: 600; color: var(--white); }
-  .sub { color: rgba(255,255,255,0.6); font-size: 13px; margin-top: 2px; }
-  .vc-btn {
-    display: inline-flex; align-items: center; gap: 6px; background: var(--green); color: #06210f;
-    font-weight: 700; font-size: 12.5px; padding: 7px 12px; border-radius: 8px; text-decoration: none;
-    white-space: nowrap; border: 0; cursor: pointer; font-family: inherit;
-  }
-  .vc-btn:hover { filter: brightness(1.08); }
-  .vc-btn.secondary { background: transparent; color: var(--gold-light); border: 1px solid rgba(245,158,11,0.4); }
-  .file-meta { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
-  .file-meta.old { color: #f59e0b; }
-  .small-link { display: block; margin-top: 6px; font-size: 12px; color: var(--muted); text-decoration: none; }
-  .small-link:hover { color: var(--gold-light); }
-  .court-panel .small-link, .court-panel .file-meta { display: inline; margin: 0; }
-  .judges-btn { background: none; border: 0; padding: 0; font-family: inherit; color: var(--green); font-weight: 600; font-size: 13px; cursor: pointer; }
-  .judges-btn:hover { text-decoration: underline; }
-  .judge-soon { color: var(--muted); font-size: 12.5px; }
-
-  .empty-state { padding: 60px 20px; text-align: center; color: var(--muted); font-size: 15px; }
-
-  @media (max-width: 760px) {
-    .wrap { padding: 32px 16px 72px; }
-    .steps { grid-template-columns: 1fr; }
-  }
-</style>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=692c50cc">
+<script>document.documentElement.classList.add('js')</script>
+<script src="assets/site.js?v=692c50cc" defer></script>
+<script src="assets/vc.js?v=692c50cc" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://familylawreformindia.netlify.app/court-vc-links#page", "url": "https://familylawreformindia.netlify.app/court-vc-links", "name": "Court VC Links: All-India District Court & Delhi Judges", "description": "Find the official video conferencing link for district courts across India, and for Delhi judges by name. Checked every week.", "inLanguage": "en-IN", "dateModified": "2026-12-21", "isPartOf": {"@id": "https://familylawreformindia.netlify.app/#website"}, "publisher": {"@id": "https://familylawreformindia.netlify.app/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://familylawreformindia.netlify.app/"}, {"@type": "ListItem", "position": 2, "name": "Find your court’s video link", "item": "https://familylawreformindia.netlify.app/court-vc-links"}]}]}</script>
 </head>
-<body>
-<div class="wrap">
-
-  <a href="./#ecourts-tools" class="back-link">&larr; Back to FLRN</a>
-
-  <span class="section-label">District Courts of India</span>
-  <h1>Find a Court&rsquo;s Video-Conferencing Link</h1>
-  <p class="lead">Choose a state or UT, then the district or court. Where the court publishes a judge-wise list, you can pick the judge too &mdash; or just type a judge&rsquo;s name below.</p>
-
-  <div class="disclaimer">
-    <span class="icon">&#9888;&#65039;</span>
-    <p><strong>This is an unofficial, community-maintained directory</strong> built only from official district court websites (<em>*.dcourts.gov.in</em>) and the VC-link files they publish &mdash; nothing is altered. Courts reissue VC links often and not every court publishes them online, so check the date shown, use &lsquo;Search this court&rsquo;s site&rsquo; for anything newer, and always confirm your actual hearing link with the court or your advocate.</p>
-  </div>
-
-  <div class="steps">
-    <div class="step">
-      <label for="stateSel">1 &middot; State / UT</label>
-      <select id="stateSel"><option value="">All states &amp; UTs</option></select>
-      <span class="hint" id="stateHint"></span>
-    </div>
-    <div class="step">
-      <label for="courtSel">2 &middot; District / Court</label>
-      <select id="courtSel" disabled><option value="">Select a state first</option></select>
-      <span class="hint" id="courtHint"></span>
-    </div>
-    <div class="step">
-      <label for="judgeSel">3 &middot; Judge</label>
-      <select id="judgeSel" disabled><option value="">Select a court first</option></select>
-      <span class="hint" id="judgeHint"></span>
-    </div>
-  </div>
-
-  <div class="judge-search">
-    <input type="text" id="judgeSearch" placeholder="Or type a judge&rsquo;s name or designation&hellip;" autocomplete="off" aria-label="Search judges by name">
-    <button class="reset-btn" id="resetBtn" type="button">Reset</button>
-  </div>
-
-  <div class="meta-row">
-    <span id="resultCount">Loading&hellip;</span>
-    <span id="checkedOn"></span>
-  </div>
-
-  <div id="results"></div>
-
+<body class="p-court-vc-links">
+<a class="skip" href="#main">Skip to the content</a><header class="top"><a class="mark" href="./" aria-label="FLRN home"><svg viewBox="0 0 34 34" aria-hidden="true"><path fill="#f59e0b" d="M2 32v-8h7.5v-7H17v-7h7.5V2H32v30z"/></svg><b>FLRN</b><span>Family Law Reform Network India</span></a><nav class="nav" aria-label="Main"><details><summary>Get help <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="drop"><a href="police-at-your-door">Police at your door<small>Five questions to ask, and your rights</small></a><a href="legal-roadmap">Legal roadmap<small>Every step, for a husband and for a wife</small></a><a href="evidence-in-court">Evidence in court<small>Get your chats and recordings accepted</small></a><a href="draft-with-ai">Draft with AI<small>A first draft, without fake cases</small></a><a href="court-tools">Court tools<small>E-filing, judges and case status</small></a><a href="legal-roadmap#free-legal-help">Free legal help<small>In every district of India</small></a></div></details><a href="judgments">Judgments</a><a href="court-vc-links" aria-current="page">Court video links</a><details><summary>The movement <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="drop"><a href="timeline">Timeline<small>1890 to today, year by year</small></a><a href="petitions">Petitions<small>Sign the open ones</small></a><a href="coalition">Coalition<small>Organisations and voices</small></a><a href="advocates">Advocates<small>Lawyers who speak out</small></a><a href="updates">Updates<small>What has changed</small></a><a href="about">Why we exist<small>And how we check what we publish</small></a></div></details><a class="btn btn-gold" href="join">Join</a></nav><button class="top-btn js-only" type="button" data-open="search" aria-label="Search the site"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span class="lbl">Search</span><kbd aria-hidden="true">/</kbd></button><a class="top-btn js-only" href="case-file" aria-label="My case file"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v17l-6-4.5L6 21z"/></svg><span class="n" id="cf-n" hidden></span></a></header>
+<main id="main">
+<div class="banner slim"><div class="art-frame"><picture><source media="(max-width: 760px)" srcset="assets/img/climb-m.webp" width="1400" height="2040"><img src="assets/img/climb.webp" alt="" width="3344" height="2040" fetchpriority="high" style="--x:53.8%;--y:86.7%;--z:1.25;--mx:20.0%;--my:86.7%;--mz:1"></picture></div><div class="banner-copy"><h1>Find your court’s video link</h1><p>Choose your state, then your court. In Delhi, go straight to your judge.</p></div></div><section class="band tight" id="finder"><div class="in">
+<form id="vc-form" autocomplete="off">
+<div class="vc-steps">
+<label class="field">1. State or union territory<select id="vc-state"><option value="">Choose a state</option></select></label>
+<label class="field">2. District or court<select id="vc-court" disabled><option value="">Choose a state first</option></select></label>
+<label class="field">3. Judge (Delhi only)<select id="vc-judge" disabled><option value="">Choose a court first</option></select></label>
 </div>
+<div class="vc-search"><label class="field">Or type a judge, court or district<input id="vc-q" type="search" placeholder="Saket, or a judge’s name" enterkeyhint="search"></label><button class="btn btn-line" type="reset" id="vc-reset">Clear</button></div>
+</form>
+<p class="jstatus" id="vc-status" role="status">Loading the list of courts…</p>
+<div id="vc-panel"></div>
+<div id="vc-results"></div>
+<div class="btn-row" id="vc-more" hidden><button class="btn btn-line" type="button">Show more</button></div>
+<noscript><p class="note">This finder needs JavaScript. You can open any court’s own website through the <a href="https://ecommitteesci.gov.in/service/district-courts-portal/" target="_blank" rel="noopener">district courts portal</a>. Video links are usually under ‘Documents’.</p></noscript>
+</div></section>
+<section class="band wash" id="before-you-join"><div class="in">
+<div class="cols">
+<div><h2>Before you join</h2>
+<ul class="dots"><li>Courts change their links often. Confirm yours with the court or your advocate on the day</li><li>Open links only on a court’s official site or in a message from your own advocate</li><li>Keep your case number and an identity proof with you</li><li>If a link here does not work, open the court’s own page next to it and look for the latest list</li></ul></div>
+<div><h2>Where these come from</h2>
+<p>Straight from each district court’s official website. We check them every week. Delhi’s complexes publish lists by judge, so for Delhi you can go straight to a judge’s link. Other courts publish one file or page for the whole district.</p>
+<p><a class="more" href="court-tools">More court tools <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p></div>
+</div></div></section>
 
-<script>
-(function () {
-  function parseCSV(text) {
-    const rows = [];
-    let row = [], field = '', inQuotes = false;
-    for (let i = 0; i < text.length; i++) {
-      const c = text[i], next = text[i + 1];
-      if (inQuotes) {
-        if (c === '"' && next === '"') { field += '"'; i++; }
-        else if (c === '"') { inQuotes = false; }
-        else { field += c; }
-      } else {
-        if (c === '"') { inQuotes = true; }
-        else if (c === ',') { row.push(field); field = ''; }
-        else if (c === '\r') { /* skip */ }
-        else if (c === '\n') { row.push(field); rows.push(row); row = []; field = ''; }
-        else { field += c; }
-      }
-    }
-    if (field.length || row.length) { row.push(field); rows.push(row); }
-    return rows.filter(r => r.length > 1 || r[0] !== '');
-  }
-  function esc(s) {
-    return (s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  }
-  function fmtDate(iso) {
-    if (!iso) return '';
-    const [y, m, d] = iso.split('-');
-    return `${+d} ${['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m - 1]} ${y}`;
-  }
-
-  const $ = id => document.getElementById(id);
-  const els = {
-    state: $('stateSel'), court: $('courtSel'), judge: $('judgeSel'),
-    stateHint: $('stateHint'), courtHint: $('courtHint'), judgeHint: $('judgeHint'),
-    search: $('judgeSearch'), reset: $('resetBtn'),
-    count: $('resultCount'), checked: $('checkedOn'), results: $('results'),
-  };
-
-  let courts = [];        // {id, court, state, site, vc_page, vc_file, vc_file_date, search, judges: []}
-  let judges = [];        // flattened judge rows with .courtId
-  let staleBefore = '';
-
-  // ---------- rendering helpers ----------
-  function vcActions(c) {
-    const parts = [];
-    if (c.vc_file) {
-      const old = c.vc_file_date < staleBefore;
-      parts.push(`<a class="vc-btn" href="${esc(c.vc_file)}" target="_blank" rel="noopener noreferrer">Latest VC links &rarr;</a>`);
-      parts.push(`<span class="file-meta${old ? ' old' : ''}">Published ${fmtDate(c.vc_file_date)}${old ? ' &mdash; may be outdated' : ''}</span>`);
-    } else if (c.vc_page) {
-      parts.push(`<a class="vc-btn secondary" href="${esc(c.vc_page)}" target="_blank" rel="noopener noreferrer">VC links page &rarr;</a>`);
-    } else {
-      parts.push(`<a class="vc-btn secondary" href="${esc(c.search)}" target="_blank" rel="noopener noreferrer">Search this court&rsquo;s site &rarr;</a>`);
-      parts.push(`<span class="file-meta">No VC-links file found on the site</span>`);
-    }
-    if (c.vc_file && c.vc_page) parts.push(`<a class="small-link" href="${esc(c.vc_page)}" target="_blank" rel="noopener noreferrer">All VC documents &rarr;</a>`);
-    if (c.vc_file || c.vc_page) parts.push(`<a class="small-link" href="${esc(c.search)}" target="_blank" rel="noopener noreferrer">Search this court&rsquo;s site &rarr;</a>`);
-    return parts.join('\n');
-  }
-
-  function judgeTable(rows, showCourt) {
-    if (!rows.length) return `<div class="table-wrap"><div class="empty-state">No matching judges.</div></div>`;
-    return `<div class="table-wrap"><table>
-      <thead><tr><th>Judge</th>${showCourt ? '<th>Court</th>' : ''}<th>VC Link</th></tr></thead>
-      <tbody>${rows.slice(0, 400).map(j => {
-        const c = courtById[j.courtId];
-        return `<tr>
-          <td><div class="name">${esc(j.name)}</div><div class="sub">${esc(j.designation)}</div></td>
-          ${showCourt ? `<td><div class="name" style="font-weight:500">${esc(c.court)}</div><div class="sub">${esc(c.state)}</div>
-            <a class="small-link" href="${esc(c.vc_page || c.site)}" target="_blank" rel="noopener noreferrer">Verify at official source &rarr;</a></td>` : ''}
-          <td><a class="vc-btn" href="${esc(j.link)}" target="_blank" rel="noopener noreferrer">Join / Copy Link &rarr;</a>
-            ${j.email ? `<span class="file-meta">${esc(j.email)}</span>` : ''}</td>
-        </tr>`; }).join('')}</tbody></table></div>`;
-  }
-
-  function courtTable(list) {
-    if (!list.length) return `<div class="table-wrap"><div class="empty-state">No courts found.</div></div>`;
-    return `<div class="table-wrap"><table>
-      <thead><tr><th>Court</th><th>VC Links (official)</th><th>Court Website</th><th>Judges</th></tr></thead>
-      <tbody>${list.map(c => `<tr>
-        <td><div class="name">${esc(c.court)}</div><div class="sub">${esc(c.state)}</div></td>
-        <td>${vcActions(c)}</td>
-        <td><a class="small-link" style="margin-top:0" href="${esc(c.site)}" target="_blank" rel="noopener noreferrer">${esc(c.site.replace('https://', '').replace(/\/$/, ''))} &rarr;</a></td>
-        <td>${c.judges.length
-          ? `<button class="judges-btn" data-court="${esc(c.id)}">${c.judges.length} judges &rarr;</button>`
-          : '<span class="judge-soon">Not published</span>'}</td>
-      </tr>`).join('')}</tbody></table></div>`;
-  }
-
-  // ---------- state ----------
-  let courtById = {};
-
-  function fillCourts() {
-    const st = els.state.value;
-    if (!st) {
-      els.court.innerHTML = '<option value="">Select a state first</option>';
-      els.court.disabled = true;
-      els.courtHint.textContent = '';
-      return;
-    }
-    const list = courts.filter(c => c.state === st);
-    els.court.innerHTML = `<option value="">All ${list.length} courts in ${esc(st)}</option>` +
-      list.map(c => `<option value="${esc(c.id)}">${esc(c.court)}</option>`).join('');
-    els.court.disabled = false;
-    const withJudges = list.filter(c => c.judges.length).length;
-    els.courtHint.textContent = withJudges ? `${withJudges} with judge-wise lists` : '';
-  }
-
-  function fillJudges() {
-    const c = courtById[els.court.value];
-    if (!c) {
-      els.judge.innerHTML = '<option value="">Select a court first</option>';
-      els.judge.disabled = true;
-      els.judgeHint.textContent = '';
-      return;
-    }
-    if (!c.judges.length) {
-      els.judge.innerHTML = '<option value="">No judge-wise list published</option>';
-      els.judge.disabled = true;
-      els.judgeHint.textContent = 'Use the court’s VC file below';
-      return;
-    }
-    const sorted = [...c.judges].sort((a, b) => a.sortName.localeCompare(b.sortName));
-    els.judge.innerHTML = `<option value="">All ${sorted.length} judges</option>` +
-      sorted.map(j => `<option value="${esc(j.key)}">${esc(j.name)} — ${esc(j.designation)}</option>`).join('');
-    els.judge.disabled = false;
-    els.judgeHint.textContent = '';
-  }
-
-  function syncUrl() {
-    const p = new URLSearchParams();
-    if (els.state.value) p.set('state', els.state.value);
-    if (els.court.value) p.set('court', els.court.value);
-    if (els.judge.value) p.set('judge', els.judge.value);
-    if (els.search.value.trim()) p.set('q', els.search.value.trim());
-    const qs = p.toString();
-    history.replaceState(null, '', qs ? '?' + qs : location.pathname);
-  }
-
-  function render() {
-    syncUrl();
-    const st = els.state.value, c = courtById[els.court.value], jk = els.judge.value;
-    const q = els.search.value.trim().toLowerCase();
-
-    // Free-text judge search wins: search judges within the current state / court scope.
-    if (q) {
-      const pool = judges.filter(j => (!st || courtById[j.courtId].state === st) && (!c || j.courtId === c.id));
-      const hits = pool.filter(j => (j.name + ' ' + j.designation + ' ' + courtById[j.courtId].court).toLowerCase().includes(q));
-      els.count.textContent = `${hits.length} judge${hits.length === 1 ? '' : 's'} match “${els.search.value.trim()}”` +
-        (pool.length ? '' : ' — judge-wise lists are not available for this selection yet');
-      els.results.innerHTML = judgeTable(hits, !c);
-      return;
-    }
-
-    if (c) {
-      const shown = jk ? c.judges.filter(j => j.key === jk) : c.judges;
-      els.count.textContent = c.judges.length ? `${shown.length} of ${c.judges.length} judges` : '1 court';
-      els.results.innerHTML = `
-        <div class="court-panel">
-          <h2>${esc(c.court)}</h2>
-          <div class="state">${esc(c.state)} &middot; <a class="small-link" href="${esc(c.site)}" target="_blank" rel="noopener noreferrer">${esc(c.site.replace('https://', '').replace(/\/$/, ''))} &rarr;</a></div>
-          <div class="actions">${vcActions(c)}</div>
-        </div>
-        ${c.judges.length ? judgeTable(shown, false) : ''}`;
-      return;
-    }
-
-    const list = st ? courts.filter(x => x.state === st) : courts;
-    els.count.textContent = `${list.length} court${list.length === 1 ? '' : 's'}` + (st ? ` in ${st}` : ` across ${new Set(courts.map(x => x.state)).size} states & UTs`);
-    els.results.innerHTML = courtTable(list);
-  }
-
-  // ---------- events ----------
-  els.state.addEventListener('change', () => { fillCourts(); fillJudges(); render(); });
-  els.court.addEventListener('change', () => { fillJudges(); render(); });
-  els.judge.addEventListener('change', render);
-  els.search.addEventListener('input', render);
-  els.reset.addEventListener('click', () => {
-    els.state.value = ''; els.search.value = '';
-    fillCourts(); fillJudges(); render();
-  });
-  els.results.addEventListener('click', e => {
-    const b = e.target.closest('.judges-btn');
-    if (!b) return;
-    const c = courtById[b.dataset.court];
-    els.state.value = c.state; fillCourts();
-    els.court.value = c.id; fillJudges();
-    els.search.value = '';
-    render();
-    els.results.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  });
-
-  // ---------- load ----------
-  Promise.all([
-    fetch('data/india-district-courts.json').then(r => r.json()),
-    fetch('data/delhi-court-vc-links.csv').then(r => r.text()),
-    fetch('data/vc-links-manifest.json').then(r => r.json()),
-  ]).then(([india, delhiCsv, delhiManifest]) => {
-    const checked = new Date(india.checked);
-    checked.setFullYear(checked.getFullYear() - 1);
-    staleBefore = checked.toISOString().slice(0, 10);
-
-    // Delhi: one entry per court complex, with the judge-wise rows from the courts' own PDFs.
-    const rows = parseCSV(delhiCsv);
-    const header = rows[0];
-    const delhiRows = rows.slice(1).map(r => Object.fromEntries(header.map((h, i) => [h, r[i] || ''])))
-      .filter(r => r['Judge Name'] && !r['Judge Name'].startsWith('('));
-    const complexes = {};
-    delhiRows.forEach(r => {
-      const d = r['District/Complex'];
-      if (!complexes[d]) {
-        const src = r['Source Page (official)'];
-        const m = delhiManifest[d] || {};
-        complexes[d] = {
-          id: 'dl-' + d.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
-          court: d.includes(' - ') ? `${d.split(' - ')[1]} (${d.split(' - ')[0]} District)` : `${d} District`,
-          state: 'Delhi',
-          site: new URL(src).origin + '/',
-          vc_page: src,
-          vc_file: m.pdf_url || null,
-          vc_file_date: m.pdf_date || null,
-          search: new URL(src).origin + '/?s=video+conferencing',
-          judges: [],
-        };
-      }
-      complexes[d].judges.push({
-        key: (r['Email'] || r['Judge Name']).toLowerCase(),
-        name: r['Judge Name'],
-        sortName: r['Judge Name'].replace(/^(sh|shri|ms|mr|dr|smt|mrs)\.?\s+/i, '').toLowerCase(),
-        designation: r['Designation'],
-        email: r['Email'],
-        link: r['VC Link'],
-        courtId: complexes[d].id,
-      });
-    });
-
-    const others = india.courts.filter(c => c.state !== 'Delhi').map(c => ({
-      ...c,
-      id: c.site.replace('https://', '').split('.')[0],
-      judges: [],
-    }));
-    courts = [...others, ...Object.values(complexes)]
-      .sort((a, b) => a.state.localeCompare(b.state) || a.court.localeCompare(b.court));
-    courtById = Object.fromEntries(courts.map(c => [c.id, c]));
-    judges = courts.flatMap(c => c.judges);
-
-    const states = [...new Set(courts.map(c => c.state))].sort();
-    els.state.innerHTML = '<option value="">All states &amp; UTs</option>' +
-      states.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join('');
-    els.stateHint.textContent = `${courts.length} courts · ${judges.length} judges with direct links`;
-    els.checked.textContent = 'Directory last checked: ' + fmtDate(india.checked);
-
-    // Restore a shared/bookmarked selection from the URL.
-    const p = new URLSearchParams(location.search);
-    if (p.get('state') && states.includes(p.get('state'))) { els.state.value = p.get('state'); }
-    fillCourts();
-    if (p.get('court') && courtById[p.get('court')] && courtById[p.get('court')].state === els.state.value) { els.court.value = p.get('court'); }
-    fillJudges();
-    if (p.get('judge') && !els.judge.disabled) { els.judge.value = p.get('judge'); }
-    if (p.get('q')) els.search.value = p.get('q');
-    render();
-  }).catch(() => {
-    els.count.textContent = 'Could not load the directory right now.';
-    els.results.innerHTML = '<div class="table-wrap"><div class="empty-state">Could not load the court data files.</div></div>';
-  });
-})();
-</script>
+</main>
+<footer class="foot"><div class="in"><div class="foot-grid"><div><p class="big" style="color:#fff;margin:0">Every step forward builds on the last.</p><p>An independent network. Petitions, protests, rulings and advocates, in one place.</p></div><div><h2>Get help</h2><ul><li><a href="police-at-your-door">Police at your door</a></li><li><a href="legal-roadmap">Legal roadmap</a></li><li><a href="evidence-in-court">Evidence in court</a></li><li><a href="draft-with-ai">Draft with AI</a></li><li><a href="court-tools">Court tools</a></li><li><a href="legal-roadmap#free-legal-help">Free legal help</a></li></ul></div><div><h2>Judgments</h2><ul><li><a href="judgments">All rulings</a></li><li><a href="498a-judgments">498A and false cases</a></li><li><a href="child-custody-judgments">Child custody</a></li><li><a href="maintenance-judgments">Maintenance and alimony</a></li><li><a href="perjury-340-judgments">Perjury and Section 340</a></li><li><a href="divorce-cruelty-judgments">Divorce and procedure</a></li><li><a href="court-vc-links">Court video links</a></li></ul></div><div><h2>The movement</h2><ul><li><a href="timeline">Timeline</a></li><li><a href="petitions">Petitions</a></li><li><a href="coalition">Coalition</a></li><li><a href="advocates">Advocates</a></li><li><a href="updates">Updates</a></li><li><a href="about">Why we exist</a></li><li><a href="join">Join the network</a></li></ul></div></div><div class="foot-end"><p style="margin:0">This site gives general information. It is not legal advice, and no result is promised. Every case is different: please speak to a qualified advocate, or your <a href="legal-roadmap#free-legal-help">free legal aid office</a>, before you act.</p><p>© 2026 Family Law Reform Network India</p></div></div></footer>
+<nav class="tabs" aria-label="Quick links"><a href="./"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 11 8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a><a href="./#help"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.4a2.6 2.6 0 1 1 3.8 2.5c-.9.5-1.3 1-1.3 2M12 17h.01"/></svg>Get help</a><a href="judgments"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M8 20h8M5 7h14M5 7l-3 7a3.4 3.4 0 0 0 6 0zM19 7l-3 7a3.4 3.4 0 0 0 6 0z"/></svg>Judgments</a><a href="court-vc-links" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="m15 11 6-3.5v9L15 13"/></svg>Court links</a><button type="button" data-open="menu"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button></nav>
+<dialog class="search" id="search" aria-label="Search the site"><div class="search-top"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" aria-label="Search rulings, steps, courts and people" placeholder="Search the whole site" autocomplete="off" enterkeyhint="search"><button class="iconbtn" type="button" data-close aria-label="Close search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="results" id="results"></div></dialog><dialog class="sheet" id="menu" aria-label="Menu"><div class="sheet-top"><b>Menu</b><button class="iconbtn" type="button" data-close aria-label="Close menu"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><h3>Get help</h3><ul><li><a href="police-at-your-door">Police at your door</a></li><li><a href="legal-roadmap">Legal roadmap</a></li><li><a href="evidence-in-court">Evidence in court</a></li><li><a href="draft-with-ai">Draft with AI</a></li><li><a href="court-tools">Court tools</a></li><li><a href="legal-roadmap#free-legal-help">Free legal help</a></li></ul><h3>Look it up</h3><ul><li><a href="judgments">Judgments</a></li><li><a href="case-file">My case file</a></li><li><a href="court-vc-links" aria-current="page">Court video links</a></li></ul><h3>The movement</h3><ul><li><a href="timeline">Timeline</a></li><li><a href="petitions">Petitions</a></li><li><a href="coalition">Coalition</a></li><li><a href="advocates">Advocates</a></li><li><a href="updates">Updates</a></li><li><a href="about">Why we exist</a></li><li><a href="join">Join the network</a></li></ul></dialog>
 </body>
 </html>
