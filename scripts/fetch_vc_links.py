@@ -72,7 +72,7 @@ CSV_HEADER = [
 DISTRICT_SOURCES = {
     "Central - Tis Hazari": "https://centraldelhi.dcourts.gov.in/document-category/central-district-vc-links/",
     "Central - Rouse Avenue": "https://centraldelhi.dcourts.gov.in/document-category/rouse-avenue-district-court-vc-links/",
-    "West": "https://westdelhi.dcourts.gov.in/document-category/vc-links/",
+    "West - Tis Hazari": "https://westdelhi.dcourts.gov.in/document-category/vc-links/",
     "East - Karkardooma": "https://eastdelhi.dcourts.gov.in/document-category/vc-links/",
     "North East - Karkardooma": "https://northeast.dcourts.gov.in/document-category/vc-links/",
     "Shahdara - Karkardooma": "https://shahdara.dcourts.gov.in/document-category/vc-links/",

@@ -56,7 +56,7 @@ Promise.all([
     + ' Delhi judges. Last checked ' + day(india.checked.slice(0, 10)) + '.';
   const p = new URLSearchParams(location.search);
   if (p.get('state') && states.includes(p.get('state'))) { stateSel.value = p.get('state'); fillCourts(); }
-  if (p.get('court')) { const c = courts.find(x => x.id === p.get('court')); if (c) { stateSel.value = c.state; fillCourts(); courtSel.value = c.id; fillJudges(); } }
+  if (p.get('court')) { const old = {'dl-west': 'dl-west-tis-hazari'}, c = courts.find(x => x.id === (old[p.get('court')] || p.get('court'))); if (c) { stateSel.value = c.state; fillCourts(); courtSel.value = c.id; fillJudges(); } }
   if (p.get('judge')) { judgeSel.value = p.get('judge'); if (judgeSel.selectedIndex < 0) judgeSel.value = ''; }
   if (p.get('q')) q.value = p.get('q');
   draw();
