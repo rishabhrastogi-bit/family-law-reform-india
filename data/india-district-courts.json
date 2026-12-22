@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15",
+ "checked": "2026-12-22",
  "source": "Official district court websites (*.dcourts.gov.in), discovered via certificate-transparency logs and each site's own Documents page and search",
  "courts": [
   {
@@ -1437,8 +1437,8 @@
    "state": "Haryana",
    "site": "https://faridabad.dcourts.gov.in/",
    "vc_page": "https://faridabad.dcourts.gov.in/document-category/video-conferencing/",
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec018004d637b6236202217be3dfcdd8/uploads/2026/12/2026121023.pdf",
-   "vc_file_date": "2026-12-10",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec018004d637b6236202217be3dfcdd8/uploads/2026/12/2026122215.pdf",
+   "vc_file_date": "2026-12-22",
    "vc_file_title": null,
    "search": "https://faridabad.dcourts.gov.in/?s=video+conferencing"
   },
@@ -1447,8 +1447,8 @@
    "state": "Haryana",
    "site": "https://fatehabad.dcourts.gov.in/",
    "vc_page": null,
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec03bfbb56bee68d99affaa64f189045/uploads/2026/12/2026121131.pdf",
-   "vc_file_date": "2026-12-11",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec03bfbb56bee68d99affaa64f189045/uploads/2026/12/2026121857.pdf",
+   "vc_file_date": "2026-12-18",
    "vc_file_title": "Links for Video Conferencing in Courts",
    "search": "https://fatehabad.dcourts.gov.in/?s=video+conferencing"
   },
@@ -1467,8 +1467,8 @@
    "state": "Haryana",
    "site": "https://hisar.dcourts.gov.in/",
    "vc_page": null,
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec02ac45088df2e8d3cd2d8fbafceb92/uploads/2026/11/2026110399.pdf",
-   "vc_file_date": "2026-11-03",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec02ac45088df2e8d3cd2d8fbafceb92/uploads/2026/12/2026121671.pdf",
+   "vc_file_date": "2026-12-16",
    "vc_file_title": "Links for Video Conferencing in Courts",
    "search": "https://hisar.dcourts.gov.in/?s=video+conferencing"
   },
@@ -1487,8 +1487,8 @@
    "state": "Haryana",
    "site": "https://jind.dcourts.gov.in/",
    "vc_page": null,
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec038a50bae297807da9e97722a0b3fd/uploads/2026/09/2026091037.pdf",
-   "vc_file_date": "2026-09-10",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec038a50bae297807da9e97722a0b3fd/uploads/2026/12/2026121699.pdf",
+   "vc_file_date": "2026-12-16",
    "vc_file_title": "Link for Video Conferencing (Court Wise)",
    "search": "https://jind.dcourts.gov.in/?s=video+conferencing"
   },
@@ -1507,8 +1507,8 @@
    "state": "Haryana",
    "site": "https://karnal.dcourts.gov.in/",
    "vc_page": null,
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec03485843481a7edacbfce101ecb1e4/uploads/2026/12/2026121567.pdf",
-   "vc_file_date": "2026-12-15",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec03485843481a7edacbfce101ecb1e4/uploads/2026/12/2026121642.pdf",
+   "vc_file_date": "2026-12-16",
    "vc_file_title": "Links for VC relating to Sessions Division, Karnal",
    "search": "https://karnal.dcourts.gov.in/?s=video+conferencing"
   },
@@ -1527,8 +1527,8 @@
    "state": "Haryana",
    "site": "https://narnaul.dcourts.gov.in/",
    "vc_page": null,
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec03706608cfdbcc1886bb7eea5513f9/uploads/2026/08/2026080465.pdf",
-   "vc_file_date": "2026-08-04",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec03706608cfdbcc1886bb7eea5513f9/uploads/2026/12/2026122031.pdf",
+   "vc_file_date": "2026-12-20",
    "vc_file_title": "Links for Video Conferencing in Courts",
    "search": "https://narnaul.dcourts.gov.in/?s=video+conferencing"
   },
@@ -1537,9 +1537,9 @@
    "state": "Haryana",
    "site": "https://nuh.dcourts.gov.in/",
    "vc_page": null,
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec033a30be93eb45566a90f4e95ee72a/uploads/2026/09/2026092950.pdf",
-   "vc_file_date": "2026-09-29",
-   "vc_file_title": "Link for Video Conferencing in Court",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec033a30be93eb45566a90f4e95ee72a/uploads/2026/12/2026121862.pdf",
+   "vc_file_date": "2026-12-18",
+   "vc_file_title": "Link for Video Conferencing",
    "search": "https://nuh.dcourts.gov.in/?s=video+conferencing"
   },
   {
@@ -1597,8 +1597,8 @@
    "state": "Haryana",
    "site": "https://sirsa.dcourts.gov.in/",
    "vc_page": null,
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec0175b9b6dc7fe44437c6e0a69fd863/uploads/2026/12/2026121569.pdf",
-   "vc_file_date": "2026-12-15",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec0175b9b6dc7fe44437c6e0a69fd863/uploads/2026/12/2026122160.pdf",
+   "vc_file_date": "2026-12-21",
    "vc_file_title": "Links for Video Conferencing in Courts",
    "search": "https://sirsa.dcourts.gov.in/?s=video+conferencing"
   },
@@ -1607,8 +1607,8 @@
    "state": "Haryana",
    "site": "https://sonepat.dcourts.gov.in/",
    "vc_page": null,
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec03f0eaf559f89ca17022783964ebe9/uploads/2026/11/2026111152.pdf",
-   "vc_file_date": "2026-11-11",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec03f0eaf559f89ca17022783964ebe9/uploads/2026/12/2026121863.pdf",
+   "vc_file_date": "2026-12-18",
    "vc_file_title": "Link for Video Conferencing (Court Wise)",
    "search": "https://sonepat.dcourts.gov.in/?s=video+conferencing"
   },
@@ -2437,8 +2437,8 @@
    "state": "Madhya Pradesh",
    "site": "https://gwalior.dcourts.gov.in/",
    "vc_page": "https://gwalior.dcourts.gov.in/document-category/vc-meeting-room-links/",
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec029808ae38758804501ca3fc069705/uploads/2026/10/2026102729.pdf",
-   "vc_file_date": "2026-10-27",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec029808ae38758804501ca3fc069705/uploads/2026/12/2026121925.pdf",
+   "vc_file_date": "2026-12-19",
    "vc_file_title": null,
    "search": "https://gwalior.dcourts.gov.in/?s=video+conferencing"
   },
@@ -3617,8 +3617,8 @@
    "state": "Punjab",
    "site": "https://bathinda.dcourts.gov.in/",
    "vc_page": null,
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec01e9fb2eda3d9c55a0d89c98d6c54b/uploads/2026/11/2026111963.pdf",
-   "vc_file_date": "2026-11-19",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec01e9fb2eda3d9c55a0d89c98d6c54b/uploads/2026/12/2026122190.pdf",
+   "vc_file_date": "2026-12-21",
    "vc_file_title": "Links for Video Conferencing in Courts",
    "search": "https://bathinda.dcourts.gov.in/?s=video+conferencing"
   },
@@ -3647,8 +3647,8 @@
    "state": "Punjab",
    "site": "https://fazilka.dcourts.gov.in/",
    "vc_page": "https://fazilka.dcourts.gov.in/document-category/links-for-video-conferencing/",
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec02c57abe86de4e516e12dfa386053f/uploads/2026/11/2026110293.pdf",
-   "vc_file_date": "2026-11-02",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec02c57abe86de4e516e12dfa386053f/uploads/2026/12/2026121834.pdf",
+   "vc_file_date": "2026-12-18",
    "vc_file_title": null,
    "search": "https://fazilka.dcourts.gov.in/?s=video+conferencing"
   },
@@ -3667,8 +3667,8 @@
    "state": "Punjab",
    "site": "https://gurdaspur.dcourts.gov.in/",
    "vc_page": null,
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec0352b738b303d90a884137546353e0/uploads/2026/12/2026121097.pdf",
-   "vc_file_date": "2026-12-10",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec0352b738b303d90a884137546353e0/uploads/2026/12/2026121660.pdf",
+   "vc_file_date": "2026-12-16",
    "vc_file_title": "Video Conferencing Link",
    "search": "https://gurdaspur.dcourts.gov.in/?s=video+conferencing"
   },
@@ -3757,8 +3757,8 @@
    "state": "Punjab",
    "site": "https://patiala.dcourts.gov.in/",
    "vc_page": null,
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec032131f8ecf18db66a758f718dc729/uploads/2026/12/2026121037.pdf",
-   "vc_file_date": "2026-12-10",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec032131f8ecf18db66a758f718dc729/uploads/2026/12/2026121680.pdf",
+   "vc_file_date": "2026-12-16",
    "vc_file_title": "Links for Video Conferencing in Courts",
    "search": "https://patiala.dcourts.gov.in/?s=video+conferencing"
   },
@@ -5107,8 +5107,8 @@
    "state": "Uttarakhand",
    "site": "https://bageshwar.dcourts.gov.in/",
    "vc_page": null,
-   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec03f24ad6f72d6cc4cb51464f2b29ab/uploads/2026/10/2026100868.pdf",
-   "vc_file_date": "2026-10-08",
+   "vc_file": "https://cdnbbsr.s3waas.gov.in/s3ec03f24ad6f72d6cc4cb51464f2b29ab/uploads/2026/12/2026121912.pdf",
+   "vc_file_date": "2026-12-19",
    "vc_file_title": "VC links for Virtual Hearing",
    "search": "https://bageshwar.dcourts.gov.in/?s=video+conferencing"
   },
